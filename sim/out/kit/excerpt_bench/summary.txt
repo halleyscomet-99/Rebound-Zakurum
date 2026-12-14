@@ -1,0 +1,8 @@
+Excerpt bench (4 x 4 s song windows; counts summed)
+
+          n  missed  weak  double  premature  unintended  coll  F1_mean  vel_corr_mean
+var                                                                                   
+C1       63       5    13       7          2           4     0    0.867          0.855
+C1_0.06  63       4    12       6          1           3     0    0.891          0.874
+N4       63       4    12      14          0           8     0    0.831          0.866
+O4       63       8     8       3          1           5     0    0.873          0.859

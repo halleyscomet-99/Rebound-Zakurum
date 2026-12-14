@@ -1,0 +1,26 @@
+Stroke feasibility: shortest correct descent T_min (s) per piece x MIDI velocity x preparation height H (NaN = no tested descent passes; right arm, default adaptive gains)
+
+[hihat]  rows: velocity (impact speed m/s), columns: H (m)
+H           0.01  0.03  0.06  0.10
+v                                 
+110 (1.35)   NaN   NaN   NaN   NaN
+127 (1.50)   NaN   NaN   NaN   NaN
+20 (0.57)   0.04  0.04  0.08  0.12
+50 (0.83)   0.12  0.12  0.06  0.12
+80 (1.09)    NaN   NaN   NaN   NaN
+
+[snare]  rows: velocity (impact speed m/s), columns: H (m)
+H           0.01  0.03  0.06  0.10
+v                                 
+110 (1.35)  0.08  0.08  0.04  0.04
+127 (1.50)  0.08  0.08  0.04  0.04
+20 (0.57)   0.04  0.04  0.10  0.12
+50 (0.83)   0.06  0.04  0.08  0.12
+80 (1.09)   0.06  0.04  0.06  0.10
+
+failure reasons (share of failing cells)
+reason
+velocity error     0.97
+extra note         0.01
+plan infeasible    0.01
+missed hit         0.01

@@ -1,0 +1,62 @@
+
+left arm, loud: T_min (s, sim-validated, NaN = not within 0.8 s)
+       snare  tom1  tom2  tom3  hihat  crash  ride
+snare   0.28  0.28  0.33  0.65   0.40   0.33  0.65
+tom1    0.28  0.28  0.33  0.80   0.40    NaN  0.65
+tom2    0.33  0.33  0.28  0.33   0.65    NaN  0.50
+tom3    0.65  0.80  0.33  0.28    NaN    NaN  0.50
+hihat   0.40  0.40  0.65   NaN   0.28   0.33   NaN
+crash   0.33   NaN   NaN   NaN   0.33    NaN   NaN
+ride    0.65  0.65  0.50  0.50    NaN    NaN  0.28
+
+left arm, medium: T_min (s, sim-validated, NaN = not within 0.8 s)
+       snare  tom1  tom2  tom3  hihat  crash  ride
+snare   0.28  0.28  0.40  0.65   0.33   0.33  0.65
+tom1    0.28  0.28  0.33  0.65   0.40   0.80  0.50
+tom2    0.40  0.33  0.28  0.33   0.65   0.65  0.40
+tom3    0.65  0.65  0.33  0.28    NaN   0.65  0.40
+hihat   0.33  0.40  0.65   NaN   0.28   0.33   NaN
+crash   0.33  0.80  0.65  0.65   0.33   0.28  0.80
+ride    0.65  0.50  0.40  0.40    NaN   0.80  0.28
+
+left arm, soft: T_min (s, sim-validated, NaN = not within 0.8 s)
+       snare  tom1  tom2  tom3  hihat  crash  ride
+snare   0.24  0.28  0.40  0.80   0.40   0.33  0.65
+tom1    0.28  0.24  0.33  0.65   0.40   0.50  0.50
+tom2    0.40  0.33  0.24  0.40   0.65   0.50  0.50
+tom3    0.80  0.65  0.40  0.24    NaN   0.50  0.50
+hihat   0.40  0.40  0.65   NaN   0.28   0.50   NaN
+crash   0.33  0.50  0.50  0.50   0.50   0.28  0.80
+ride    0.65  0.50  0.50  0.50    NaN   0.80  0.28
+
+right arm, loud: T_min (s, sim-validated, NaN = not within 0.8 s)
+       snare  tom1  tom2  tom3  hihat  crash  ride
+snare   0.28  0.28  0.33   NaN   0.50   0.65  0.50
+tom1    0.28  0.28  0.40   NaN   0.80   0.65  0.65
+tom2    0.33  0.40  0.28   NaN   0.50   0.50  0.33
+tom3     NaN   NaN   NaN   NaN    NaN    NaN   NaN
+hihat   0.50  0.80  0.50   NaN   0.28   0.80   NaN
+crash   0.65  0.65  0.50   NaN   0.80   0.28  0.50
+ride    0.50  0.65  0.33   NaN    NaN   0.50  0.50
+
+right arm, medium: T_min (s, sim-validated, NaN = not within 0.8 s)
+       snare  tom1  tom2  tom3  hihat  crash  ride
+snare   0.28  0.28  0.33   NaN   0.40   0.50  0.33
+tom1    0.28  0.28  0.33   0.5   0.40   0.40  0.50
+tom2    0.33  0.33  0.28   NaN   0.50   0.50  0.33
+tom3     NaN  0.50   NaN   NaN    NaN    NaN   NaN
+hihat   0.40  0.40  0.50   NaN   0.28   0.40  0.50
+crash   0.50  0.40  0.50   NaN   0.40   0.28  0.50
+ride    0.33  0.50  0.33   NaN   0.50   0.50  0.28
+
+right arm, soft: T_min (s, sim-validated, NaN = not within 0.8 s)
+       snare  tom1  tom2  tom3  hihat  crash  ride
+snare   0.24  0.28  0.33  0.65   0.50   0.50  0.33
+tom1    0.28  0.24  0.40  0.40   0.40   0.50  0.50
+tom2    0.33  0.40  0.24  0.50   0.33   0.50  0.33
+tom3    0.65  0.40  0.50  0.28    NaN    NaN   NaN
+hihat   0.50  0.40  0.33   NaN   0.33    NaN   NaN
+crash   0.50  0.50  0.50   NaN    NaN   0.28  0.65
+ride    0.33  0.50  0.33   NaN    NaN   0.65  0.28
+
+non-monotone cells (a feasible T below T_plan): 29/168

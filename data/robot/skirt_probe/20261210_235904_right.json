@@ -1,0 +1,28 @@
+{
+ "side": "right",
+ "holds": [
+  {
+   "t": [
+    0.1,
+    3.0
+   ],
+   "q_deg": [
+    1.5,
+    3.6,
+    -79.6,
+    3.7,
+    76.5,
+    -3.6,
+    56.5
+   ],
+   "skirt_mm": {
+    "upper arm (link3)": 2,
+    "elbow (link4)": 1,
+    "forearm (link5)": 42,
+    "wrist (link6)": 72,
+    "hand (link7)": 9000
+   },
+   "nearest": "elbow (link4)"
+  }
+ ]
+}

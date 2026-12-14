@@ -1,0 +1,15 @@
+{
+ "params": {
+  "head_k": 223500.0,
+  "head_b": 74.22,
+  "grip_k": 1.106,
+  "grip_b": 0.001681,
+  "grip_f": 0.2176,
+  "pad_raise": 0.0
+ },
+ "source": "analysis/identify_pad.py",
+ "runs": [
+  "20261022_193647",
+  "20261022_194810"
+ ]
+}

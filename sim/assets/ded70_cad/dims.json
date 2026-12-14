@@ -1,0 +1,16 @@
+{
+ "pad": {
+  "head_r": 0.083,
+  "rim_in": 0.0825,
+  "rim_out": 0.1035,
+  "rim_h": 0.025,
+  "depth": 0.04
+ },
+ "cymbal": {
+  "radius": 0.1135,
+  "thick": 0.004,
+  "nut_r": 0.0491,
+  "nut_h": 0.037
+ },
+ "source": "/home/halley/Downloads/drum.step"
+}

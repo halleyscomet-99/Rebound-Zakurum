@@ -1,0 +1,4 @@
+model,features,R2,MAE_levels,spearman,accuracy,chance
+kinematics,"swing_gyro_peak, swing_gyro_peak_400, midi_velocity",-0.29089653372495006,1.051870685203545,0.022504838082866886,0.078125,0.25
+EMG,"pre_cci, post_cci, pre_flex, pre_ext, peak_flexor, baseline_cci",0.5659398572139744,0.5745005245617878,0.7254500746712383,0.4375,0.25
+EMG + kinematics,"pre_cci, post_cci, pre_flex, pre_ext, peak_flexor, baseline_cci, swing_gyro_peak, swing_gyro_peak_400, midi_velocity",0.5761791275451416,0.5607780964317319,0.7263956561032917,0.4296875,0.25

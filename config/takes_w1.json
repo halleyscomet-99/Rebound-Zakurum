@@ -1,0 +1,81 @@
+{
+  "_doc": "Week 1 pilot take list. One pad only (study_note in session_meta), metronome 80 BPM, one strike per beat. Add one hard 'clap' strike at the start and end of every take (the processing script drops the first and last onsets automatically).",
+  "bpm": 80,
+  "pad": "tom3 (note 43) - same pad for every take",
+  "takes": [
+    {
+      "id": "01",
+      "name": "free_medium",
+      "stroke": "free",
+      "dynamic": "mf",
+      "n": 30,
+      "cue": "Loose grip, let the stick rebound freely"
+    },
+    {
+      "id": "02",
+      "name": "dead_medium",
+      "stroke": "dead",
+      "dynamic": "mf",
+      "n": 30,
+      "cue": "Same swing as 01, grip down after contact, stick stays on the head"
+    },
+    {
+      "id": "03",
+      "name": "free_soft",
+      "stroke": "free",
+      "dynamic": "p",
+      "n": 20,
+      "cue": "Loose grip, soft"
+    },
+    {
+      "id": "04",
+      "name": "dead_soft",
+      "stroke": "dead",
+      "dynamic": "p",
+      "n": 20,
+      "cue": "Grip down, soft"
+    },
+    {
+      "id": "05",
+      "name": "double_medium",
+      "stroke": "double",
+      "dynamic": "mf",
+      "n": 20,
+      "cue": "20 double strokes (two hits per motion), one pair per beat"
+    },
+    {
+      "id": "06",
+      "name": "buzz_medium",
+      "stroke": "buzz",
+      "dynamic": "mf",
+      "n": 15,
+      "cue": "15 buzz strokes, constant moderate pressure"
+    },
+    {
+      "id": "07",
+      "name": "alt_medium",
+      "stroke": "alt",
+      "pattern": [
+        "free",
+        "dead"
+      ],
+      "block": 4,
+      "dynamic": "mf",
+      "n": 64,
+      "cue": "Alternate EVERY BAR: 4 FREE then 4 DEAD, repeat. Start FREE on the HIGH click. Same start height & same swing for both - only the grip AT/AFTER contact differs. Relax and lift back between strokes."
+    },
+    {
+      "id": "08",
+      "name": "alt_soft",
+      "stroke": "alt",
+      "pattern": [
+        "free",
+        "dead"
+      ],
+      "block": 4,
+      "dynamic": "p",
+      "n": 48,
+      "cue": "Alternate EVERY BAR: 4 FREE then 4 DEAD, repeat. Start FREE on the HIGH click. Same start height & same swing for both - only the grip AT/AFTER contact differs. Relax and lift back between strokes. Soft."
+    }
+  ]
+}

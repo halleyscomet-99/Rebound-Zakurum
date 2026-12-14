@@ -1,0 +1,32 @@
+{
+  "session": "2026-10-22_S01",
+  "subject": "halley",
+  "arm": "right",
+  "created": "2026-10-22T23:31:03",
+  "myo": {
+    "placement": "upper forearm, logo on dorsal midline (extensor side)",
+    "landmark_cm_from_elbow_crease": null,
+    "photo": "photos/myo_position.jpg",
+    "flexor_channels": null,
+    "extensor_channels": null
+  },
+  "ded70": {
+    "note_map": {},
+    "pad_settings": {
+      "S_sensitivity": null,
+      "T_threshold": null,
+      "U_curve": null
+    },
+    "double_stroke_retrigger_ok": null
+  },
+  "stick": "",
+  "camera": {
+    "type": "RealSense (ghost_studio.py) + optional phone slow-mo",
+    "position": "right-front of the player, 30-45 deg off the side view",
+    "distance_m": null,
+    "height_m": null,
+    "tilt_deg": null,
+    "photo": "photos/camera_position.jpg"
+  },
+  "notes": "myo teleop robot"
+}

@@ -1,0 +1,42 @@
+{
+  "session": "2026-12-10_S01",
+  "subject": "halley",
+  "arm": "right",
+  "created": "2026-12-10T03:48:17",
+  "myo": {
+    "placement": "upper forearm, logo on dorsal midline (extensor side)",
+    "landmark_cm_from_elbow_crease": null,
+    "photo": "photos/myo_position.jpg",
+    "flexor_channels": [
+      2,
+      4,
+      5
+    ],
+    "extensor_channels": [
+      0,
+      3,
+      6
+    ],
+    "dead_channels": [],
+    "calibration": "quick_calib (channel roles: half-effort flex/ext; amplitude: P95 of drumming)"
+  },
+  "ded70": {
+    "note_map": {},
+    "pad_settings": {
+      "S_sensitivity": null,
+      "T_threshold": null,
+      "U_curve": null
+    },
+    "double_stroke_retrigger_ok": null
+  },
+  "stick": "",
+  "camera": {
+    "type": "RealSense (ghost_studio.py) + optional phone slow-mo",
+    "position": "right-front of the player, 30-45 deg off the side view",
+    "distance_m": null,
+    "height_m": null,
+    "tilt_deg": null,
+    "photo": "photos/camera_position.jpg"
+  },
+  "notes": "live EMG demo: free/dead degrees for the sim robot"
+}

@@ -1,0 +1,8 @@
+{
+ "t": "2026-12-10",
+ "how": "user turned the J8 cam by hand (motor off) to each feel; angle read with j8_bench.py read (absolute J8 encoder, this power cycle)",
+ "loose_deg": -199.59,
+ "med_deg": -158.36,
+ "tight_deg": -48.88,
+ "notes": "loose = stick swings freely in the rocker; med = held, no wobble, turns when pushed; tight = user's dead-stroke grip. Feel is not monotonic between -130 and -138 deg (user: -133.6 a bit looser than -129.9, -136.8 tighter, -135.0 looser, -138.2 tighter). Encoder absolute angles may shift after a power cycle: re-read before use."
+}

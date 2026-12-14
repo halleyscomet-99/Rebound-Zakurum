@@ -1,0 +1,60 @@
+cymbals:
+  crash:
+    offset:
+    - 0.1035
+    - 0.3164
+    - 0.5347
+    rotate_deg: 39.1
+    tilt_deg: 25.1
+  hihat:
+    offset:
+    - 0.1298
+    - 0.4399
+    - 0.0434
+    rotate_deg: 75.7
+    tilt_deg: 6.2
+  ride:
+    offset:
+    - 0.0932
+    - -0.3159
+    - 0.4866
+    rotate_deg: -33.0
+    tilt_deg: 21.4
+floor_z: -0.5
+kit_rotate_deg: 0
+pads:
+  tom1:
+    offset:
+    - 0.0949
+    - 0.1578
+    - 0.2199
+    rotate_deg: 2.2
+    tilt_deg: 38.0
+  tom2:
+    offset:
+    - 0.0679
+    - -0.0861
+    - 0.2472
+    rotate_deg: -13.5
+    tilt_deg: 50.6
+  tom3:
+    offset:
+    - 0.0441
+    - -0.305
+    - 0.0916
+    rotate_deg: -33.7
+    tilt_deg: 18.9
+rack:
+  bar_dz: 0.0
+  post_x: 0.3
+  post_y:
+  - 0.42
+  - -0.64
+robot_stand: true
+snare:
+  position:
+  - 0.5081
+  - -0.0646
+  - 0.2679
+  rotate_deg: 18.3
+  tilt_deg: 65.9

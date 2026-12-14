@@ -1,0 +1,25 @@
+task,window,features,bal_acc,bal_acc_alt_takes
+stroke4,full,EMG only,0.984,0.993
+stroke4,full,IMU only,0.962,0.986
+stroke4,full,all,0.993,1.0
+stroke4,pre,EMG only,0.888,0.959
+stroke4,pre,IMU only,0.872,0.953
+stroke4,pre,all,0.963,0.966
+grip4,full,EMG only,0.588,0.588
+grip4,full,IMU only,0.525,0.525
+grip4,full,all,0.548,0.548
+grip4,pre,EMG only,0.51,0.51
+grip4,pre,IMU only,0.532,0.532
+grip4,pre,all,0.518,0.518
+cross 10-08->10-15,full,EMG only,0.917,
+cross 10-08->10-15,full,IMU only,0.859,
+cross 10-08->10-15,full,all,0.958,
+cross 10-08->10-15,pre,EMG only,0.906,
+cross 10-08->10-15,pre,IMU only,0.724,
+cross 10-08->10-15,pre,all,0.88,
+cross 10-15->10-08,full,EMG only,0.874,
+cross 10-15->10-08,full,IMU only,0.977,
+cross 10-15->10-08,full,all,0.974,
+cross 10-15->10-08,pre,EMG only,0.909,
+cross 10-15->10-08,pre,IMU only,0.814,
+cross 10-15->10-08,pre,all,0.968,

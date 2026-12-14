@@ -1,0 +1,56 @@
+{
+  "session": "2026-10-15_S01",
+  "subject": "halley",
+  "arm": "right",
+  "created": "2026-10-15T22:30:27",
+  "myo": {
+    "placement": "upper forearm, logo on dorsal midline (extensor side)",
+    "landmark_cm_from_elbow_crease": null,
+    "photo": "photos/myo_position.jpg",
+    "flexor_channels": [
+      0,
+      6,
+      7
+    ],
+    "extensor_channels": [
+      3,
+      4
+    ],
+    "dead_channels": [],
+    "grouping_note": "calibrate suggested ext [2,3,4]; ch2 flex/ext 1.01 is not selective -> ext [3,4]",
+    "mac_note": "UNCLEAR which Myo was calibrated: C6 (My Myo) turned out to be on the UPPER arm, F9 (RtLo, 0% battery) on the forearm. Calibration/live test ran without MYO_MAC. Session abandoned -> S02."
+  },
+  "ded70": {
+    "note_map": {
+      "kick": 36,
+      "snare": 38,
+      "tom1": 48,
+      "tom2": 45,
+      "tom3": 43,
+      "hihat_open": 46,
+      "hihat_pedal": 44,
+      "crash": 49,
+      "ride": 51
+    },
+    "pad_settings": {
+      "S_sensitivity": null,
+      "T_threshold": null,
+      "U_curve": null
+    },
+    "double_stroke_retrigger_ok": null,
+    "study_note": 43,
+    "velocity_sweep": {
+      "current": "soft med 49 (6/10 at 49), normal 96.5, loud 106; AUC s<n 0.95, n<l 0.72"
+    }
+  },
+  "stick": "",
+  "camera": {
+    "type": "RealSense (ghost_studio.py) + optional phone slow-mo",
+    "position": "right-front of the player, 30-45 deg off the side view",
+    "distance_m": null,
+    "height_m": null,
+    "tilt_deg": null,
+    "photo": "photos/camera_position.jpg"
+  },
+  "notes": "W2 graded grip"
+}

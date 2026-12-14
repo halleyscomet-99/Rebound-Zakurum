@@ -1,0 +1,59 @@
+reference: rigid mount (no motor) and ideal pivot (no motor)
+variant  armature  friction  motor_mass  hit  rebound_mm  contacts  peak_N  v_in  trans_tau_Nm  j7_impact_Nm  j7_impact_cmd_Nm  j7_rms_Nm
+  rigid       0.0       0.0         0.0 True       1.247         2  33.678 1.201           NaN          6.95             6.950      1.913
+  pivot       0.0       0.0         0.0 True      15.280         5   4.577 1.238         0.832          7.00             7.544      1.901
+
+rebound_mm  (rows: reflected armature kg m^2, cols: gear friction N m; motor 0.30 kg on link7)
+friction    0.00    0.02    0.05    0.10   0.20
+armature                                       
+0.0000    15.148  12.431  10.515   9.203  9.108
+0.0001    17.105  14.587  12.088   9.952  9.481
+0.0003    31.749  17.182  13.753  10.499  8.978
+0.0010    33.253  17.761  13.805  10.140  7.902
+0.0030     3.714  16.427  12.406   8.925  6.989
+
+contacts  (rows: reflected armature kg m^2, cols: gear friction N m; motor 0.30 kg on link7)
+friction  0.00  0.02  0.05  0.10  0.20
+armature                              
+0.0000       5     2     1     1     1
+0.0001       5     2     1     1     2
+0.0003       4     3     2     2     2
+0.0010       4     2     1     1     1
+0.0030       2     2     1     1     1
+
+v_in  (rows: reflected armature kg m^2, cols: gear friction N m; motor 0.30 kg on link7)
+friction   0.00   0.02   0.05   0.10   0.20
+armature                                   
+0.0000    1.237  1.200  1.200  1.200  1.200
+0.0001    1.248  1.205  1.205  1.205  1.205
+0.0003    1.362  1.205  1.205  1.205  1.205
+0.0010    1.392  1.140  1.139  1.138  1.137
+0.0030    0.177  1.006  1.006  1.005  1.003
+
+trans_tau_Nm  (rows: reflected armature kg m^2, cols: gear friction N m; motor 0.30 kg on link7)
+friction   0.00   0.02   0.05   0.10   0.20
+armature                                   
+0.0000    0.834  0.825  0.825  0.824  0.823
+0.0001    1.103  1.026  1.026  1.025  1.022
+0.0003    1.731  1.382  1.367  1.343  1.296
+0.0010    2.742  1.816  1.798  1.768  1.710
+0.0030    0.862  2.380  2.349  2.298  2.202
+
+j7_impact_cmd_Nm  (rows: reflected armature kg m^2, cols: gear friction N m; motor 0.30 kg on link7)
+friction   0.00   0.02   0.05   0.10   0.20
+armature                                   
+0.0000    7.544  7.543  7.528  7.503  7.452
+0.0001    7.388  7.509  7.495  7.471  7.423
+0.0003    7.114  7.510  7.503  7.491  7.468
+0.0010    7.361  2.426  2.429  2.435  2.446
+0.0030    0.313  2.496  2.498  2.500  2.504
+
+j7_rms_Nm  (rows: reflected armature kg m^2, cols: gear friction N m; motor 0.30 kg on link7)
+friction   0.00   0.02   0.05   0.10   0.20
+armature                                   
+0.0000    1.905  1.904  1.904  1.904  1.904
+0.0001    1.905  1.904  1.904  1.904  1.904
+0.0003    1.909  1.904  1.905  1.905  1.905
+0.0010    1.907  1.905  1.905  1.905  1.905
+0.0030    1.906  1.906  1.906  1.906  1.906
+

@@ -1,0 +1,147 @@
+{
+ "knots_s": [
+  0.3,
+  0.38,
+  0.42,
+  0.45,
+  0.48,
+  0.55,
+  0.66
+ ],
+ "curves": {
+  "dead": [
+   0.8190419484215914,
+   0.836734852269774,
+   0.8410953505580719,
+   0.8207133079820312,
+   0.8147557871186021,
+   0.809598902374974,
+   0.8551914039420372
+  ],
+  "dead_grip": [
+   0.8820426629282666,
+   0.896230311427519,
+   0.8976451379329158,
+   0.9319963987315474,
+   0.9836840407756333,
+   0.9204064614325549,
+   0.9336923076727853
+  ],
+  "free": [
+   0.011806497051340792,
+   0.4119592399429724,
+   0.052034601068288056,
+   0.0012194216806358238,
+   0.004553137104987892,
+   0.01409363890313714,
+   0.003926659282603995
+  ],
+  "free_grip": [
+   0.03924528504054087,
+   0.19244921986205316,
+   0.15867750112168816,
+   0.019037213315469204,
+   0.0018809567151422124,
+   0.051189129512348885,
+   0.014605646371481484
+  ]
+ },
+ "squeeze_Nm": {
+  "dead": 2.0,
+  "dead_grip": 3.9568643945287896,
+  "free": 2.0,
+  "free_grip": 0.9582712534636407
+ },
+ "table": [
+  {
+   "stroke": "constant k = 0",
+   "squeeze_Nm": 2.0,
+   "rebound_mm": 231,
+   "peak_force_N": 70,
+   "force_vs_today": 0.88,
+   "hits": 1
+  },
+  {
+   "stroke": "constant k = 0.08",
+   "squeeze_Nm": 2.0,
+   "rebound_mm": 214,
+   "peak_force_N": 77,
+   "force_vs_today": 0.97,
+   "hits": 1
+  },
+  {
+   "stroke": "constant k = 0.2",
+   "squeeze_Nm": 2.0,
+   "rebound_mm": 194,
+   "peak_force_N": 76,
+   "force_vs_today": 0.96,
+   "hits": 1
+  },
+  {
+   "stroke": "constant k = 0.5",
+   "squeeze_Nm": 2.0,
+   "rebound_mm": 183,
+   "peak_force_N": 78,
+   "force_vs_today": 0.98,
+   "hits": 1
+  },
+  {
+   "stroke": "constant k = 1",
+   "squeeze_Nm": 2.0,
+   "rebound_mm": 178,
+   "peak_force_N": 79,
+   "force_vs_today": 1.0,
+   "hits": 1
+  },
+  {
+   "stroke": "drummer's EMG curve: free",
+   "squeeze_Nm": 2.0,
+   "rebound_mm": 231,
+   "peak_force_N": 75,
+   "force_vs_today": 0.95,
+   "hits": 1
+  },
+  {
+   "stroke": "drummer's EMG curve: dead",
+   "squeeze_Nm": 2.0,
+   "rebound_mm": 188,
+   "peak_force_N": 79,
+   "force_vs_today": 0.99,
+   "hits": 1
+  },
+  {
+   "stroke": "trained (arm): free",
+   "squeeze_Nm": 2.0,
+   "rebound_mm": 251,
+   "peak_force_N": 83,
+   "force_vs_today": 1.05,
+   "hits": 1
+  },
+  {
+   "stroke": "trained (arm): dead",
+   "squeeze_Nm": 2.0,
+   "rebound_mm": 178,
+   "peak_force_N": 79,
+   "force_vs_today": 1.0,
+   "hits": 1
+  },
+  {
+   "stroke": "trained (arm + grip): free",
+   "squeeze_Nm": 0.96,
+   "rebound_mm": 293,
+   "peak_force_N": 75,
+   "force_vs_today": 0.95,
+   "hits": 1
+  },
+  {
+   "stroke": "trained (arm + grip): dead",
+   "squeeze_Nm": 3.96,
+   "rebound_mm": 66,
+   "peak_force_N": 56,
+   "force_vs_today": 0.7,
+   "hits": 1
+  }
+ ],
+ "aim_m": 0.01,
+ "contact": "/home/halley/Github/GHOST/data/robot/contact_v1_left.json"
+}

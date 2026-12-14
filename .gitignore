@@ -1,0 +1,50 @@
+# --- environments and caches ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+
+# --- large media (keep the repository small; videos live with the write-up) ---
+*.mp4
+*.mov
+*.MOV
+*.mkv
+*.wav
+*.blend
+*.blend1
+*.log
+
+# --- datasets that are downloaded or rebuilt ---
+data/external/
+data/raw/
+data/processed/mmip*/
+data/viewer/
+
+# --- robot run logs and recordings (only calibration json is versioned) ---
+data/robot/**/*.csv
+data/robot/videos/
+data/robot/kitcam/
+data/robot/head_cam/
+data/robot/stroke_lab/
+data/robot/2026*_*.json
+
+# --- generated outputs (only the runtime inputs listed in analysis/README.md are versioned) ---
+analysis/report/**
+!analysis/report/**/
+!analysis/report/showcase/*.json
+!analysis/report/showcase/real1/align_poses.json
+!analysis/report/showcase/real2/render_layout_aligned.yaml
+!analysis/report/match_human/human_curves.json
+!analysis/report/train_kcurve.json
+motion/out/
+ui/out/
+animation/out/preview/
+animation/out/openarm_v2_abs.urdf
+sim/out/*.mp4
+
+# --- downloaded models (MediaPipe); the small joblib classifiers stay ---
+models/*.task
+

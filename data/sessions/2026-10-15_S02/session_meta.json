@@ -1,0 +1,55 @@
+{
+  "session": "2026-10-15_S02",
+  "subject": "halley",
+  "arm": "right",
+  "created": "2026-10-15T23:19:47",
+  "myo": {
+    "placement": "upper forearm, logo on dorsal midline (extensor side)",
+    "landmark_cm_from_elbow_crease": null,
+    "photo": "photos/myo_position.jpg",
+    "flexor_channels": [
+      5,
+      6,
+      7
+    ],
+    "extensor_channels": [
+      1,
+      3
+    ],
+    "mac": "C6:8E:B5:0D:DE:BE",
+    "device_name": "My Myo",
+    "dead_channels": [],
+    "grouping_note": "calibrate suggested ext [1,2,3]; ch2 flex/ext 0.78 not selective -> ext [1,3] (both <= 0.5). flex [5,6,7] as suggested (ch0 3.18 also flexor, 47% clipping)"
+  },
+  "ded70": {
+    "note_map": {
+      "kick": 36,
+      "snare": 38,
+      "tom1": 48,
+      "tom2": 45,
+      "tom3": 43,
+      "hihat_open": 46,
+      "hihat_pedal": 44,
+      "crash": 49,
+      "ride": 51
+    },
+    "pad_settings": {
+      "S_sensitivity": null,
+      "T_threshold": null,
+      "U_curve": null
+    },
+    "double_stroke_retrigger_ok": null,
+    "study_note": 43,
+    "velocity_sweep": "see 2026-10-15_S01/calib/velocity_sweep (2nd setting kept on the module)"
+  },
+  "stick": "",
+  "camera": {
+    "type": "RealSense (ghost_studio.py) + optional phone slow-mo",
+    "position": "right-front of the player, 30-45 deg off the side view",
+    "distance_m": null,
+    "height_m": null,
+    "tilt_deg": null,
+    "photo": "photos/camera_position.jpg"
+  },
+  "notes": "W2 graded grip; re-donned: forearm Myo = C6:8E:B5:0D:DE:BE (My Myo, swapped in), S01 calibration provenance unclear"
+}

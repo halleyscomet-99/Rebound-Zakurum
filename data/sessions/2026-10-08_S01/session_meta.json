@@ -1,0 +1,54 @@
+{
+  "session": "2026-10-08_S01",
+  "subject": "halley",
+  "arm": "right",
+  "created": "2026-10-08T16:58:30",
+  "myo": {
+    "placement": "upper forearm, logo (blue LED pod) centered on dorsal midline, band straight",
+    "landmark_cm_from_elbow_crease": null,
+    "photo": [
+      "photos/myo_position.jpeg",
+      "photos/myo_position_palm.jpeg"
+    ],
+    "flexor_channels": [
+      0,
+      6,
+      7
+    ],
+    "extensor_channels": [
+      3,
+      4,
+      5
+    ],
+    "dead_channels": []
+  },
+  "ded70": {
+    "note_map": {
+      "kick": 36,
+      "snare": 38,
+      "tom1": 48,
+      "tom2": 45,
+      "tom3": 43,
+      "hihat_open": 46,
+      "hihat_pedal": 44,
+      "crash": 49,
+      "ride": 51
+    },
+    "pad_settings": {
+      "S_sensitivity": null,
+      "T_threshold": null,
+      "U_curve": null
+    },
+    "double_stroke_retrigger_ok": true,
+    "study_note": 43,
+    "velocity_probe": {
+      "soft": "31-74, median 46",
+      "normal": "49-119, median 73",
+      "loud": "119-127, median 125 (saturates)",
+      "doubles_gap_ms": "133-152 within pair, ~400-500 between pairs"
+    }
+  },
+  "stick": "",
+  "camera": "phone side view, 60 fps",
+  "notes": ""
+}

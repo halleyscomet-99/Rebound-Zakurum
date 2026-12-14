@@ -1,0 +1,206 @@
+{
+  "_doc": "Week 3+ take list: every stroke type INSIDE every take (one type per bar, Williams order so each type follows every other equally often), so stroke is not confounded with take, electrode drift or fatigue. Per session: 64 motions per stroke type and 32 per grip level; 3 sessions on 3 days -> ~190 per stroke type, ~100 per grip level, and a whole day can be held out for testing. Same start height and swing speed for every stroke of a take; only the hand changes. Count-in: 3 hard sync hits, then play from the HIGH click. Stop after the last beat. Check each take with analysis/stroke_check.py before the next one.",
+  "bpm": 80,
+  "pad": "tom3 (note 43, same pad as Weeks 1-2) - same pad for every take",
+  "standard": "PAS rudiments (double stroke roll, multiple bounce roll); numeric rules in analysis/stroke_check.py RULES",
+  "takes": [
+    {
+      "id": "01",
+      "name": "mixed_medium_A",
+      "stroke": "mixed",
+      "design": "mixed",
+      "sequence": [
+        "free",
+        "dead",
+        "buzz",
+        "double",
+        "dead",
+        "double",
+        "free",
+        "buzz",
+        "double",
+        "buzz",
+        "dead",
+        "free",
+        "buzz",
+        "free",
+        "double",
+        "dead"
+      ],
+      "beats_per_bar": 4,
+      "dynamic": "mf",
+      "labels": {
+        "free": "FREE: loose fulcrum, let the stick rebound to its start height; 1 pad hit",
+        "dead": "DEAD: same swing as free (do NOT slow down), grip at contact, stick stays on the head; 1 pad hit",
+        "double": "DOUBLE (RR): one wrist motion, two EVEN notes (2nd as loud as the 1st) inside the beat",
+        "buzz": "BUZZ (multiple bounce): press the stick into the head, many short bounces (>= 4) in one motion"
+      },
+      "cue": "One stroke type per bar, 4 motions each, 16 bars. Watch NOW / next."
+    },
+    {
+      "id": "02",
+      "name": "mixed_medium_B",
+      "stroke": "mixed",
+      "design": "mixed",
+      "sequence": [
+        "dead",
+        "double",
+        "free",
+        "buzz",
+        "free",
+        "dead",
+        "buzz",
+        "double",
+        "buzz",
+        "free",
+        "double",
+        "dead",
+        "double",
+        "buzz",
+        "dead",
+        "free"
+      ],
+      "beats_per_bar": 4,
+      "dynamic": "mf",
+      "labels": {
+        "free": "FREE: loose fulcrum, let the stick rebound to its start height; 1 pad hit",
+        "dead": "DEAD: same swing as free (do NOT slow down), grip at contact, stick stays on the head; 1 pad hit",
+        "double": "DOUBLE (RR): one wrist motion, two EVEN notes (2nd as loud as the 1st) inside the beat",
+        "buzz": "BUZZ (multiple bounce): press the stick into the head, many short bounces (>= 4) in one motion"
+      },
+      "cue": "Same as 01, different bar order."
+    },
+    {
+      "id": "03",
+      "name": "mixed_soft_A",
+      "stroke": "mixed",
+      "design": "mixed",
+      "sequence": [
+        "free",
+        "dead",
+        "buzz",
+        "double",
+        "dead",
+        "double",
+        "free",
+        "buzz",
+        "double",
+        "buzz",
+        "dead",
+        "free",
+        "buzz",
+        "free",
+        "double",
+        "dead"
+      ],
+      "beats_per_bar": 4,
+      "dynamic": "p",
+      "labels": {
+        "free": "FREE: loose fulcrum, let the stick rebound to its start height; 1 pad hit",
+        "dead": "DEAD: same swing as free (do NOT slow down), grip at contact, stick stays on the head; 1 pad hit",
+        "double": "DOUBLE (RR): one wrist motion, two EVEN notes (2nd as loud as the 1st) inside the beat",
+        "buzz": "BUZZ (multiple bounce): press the stick into the head, many short bounces (>= 4) in one motion"
+      },
+      "cue": "Same as 01, soft (stick 5-8 cm)."
+    },
+    {
+      "id": "04",
+      "name": "mixed_soft_B",
+      "stroke": "mixed",
+      "design": "mixed",
+      "sequence": [
+        "dead",
+        "double",
+        "free",
+        "buzz",
+        "free",
+        "dead",
+        "buzz",
+        "double",
+        "buzz",
+        "free",
+        "double",
+        "dead",
+        "double",
+        "buzz",
+        "dead",
+        "free"
+      ],
+      "beats_per_bar": 4,
+      "dynamic": "p",
+      "labels": {
+        "free": "FREE: loose fulcrum, let the stick rebound to its start height; 1 pad hit",
+        "dead": "DEAD: same swing as free (do NOT slow down), grip at contact, stick stays on the head; 1 pad hit",
+        "double": "DOUBLE (RR): one wrist motion, two EVEN notes (2nd as loud as the 1st) inside the beat",
+        "buzz": "BUZZ (multiple bounce): press the stick into the head, many short bounces (>= 4) in one motion"
+      },
+      "cue": "Same as 02, soft."
+    },
+    {
+      "id": "05",
+      "name": "graded_medium",
+      "stroke": "graded",
+      "design": "graded",
+      "sequence": [
+        "g0",
+        "g1",
+        "g3",
+        "g2",
+        "g1",
+        "g2",
+        "g0",
+        "g3",
+        "g2",
+        "g3",
+        "g1",
+        "g0",
+        "g3",
+        "g0",
+        "g2",
+        "g1"
+      ],
+      "beats_per_bar": 4,
+      "dynamic": "mf",
+      "labels": {
+        "g0": "loose, let the stick rebound freely (= free)",
+        "g1": "light grip, back fingers just touching",
+        "g2": "firm grip, all fingers wrapped, small rebound",
+        "g3": "grip hard at contact, stick stays on the head (= dead)"
+      },
+      "cue": "One grip level per bar, 16 bars. Same swing for every level."
+    },
+    {
+      "id": "06",
+      "name": "graded_soft",
+      "stroke": "graded",
+      "design": "graded",
+      "sequence": [
+        "g0",
+        "g1",
+        "g3",
+        "g2",
+        "g1",
+        "g2",
+        "g0",
+        "g3",
+        "g2",
+        "g3",
+        "g1",
+        "g0",
+        "g3",
+        "g0",
+        "g2",
+        "g1"
+      ],
+      "beats_per_bar": 4,
+      "dynamic": "p",
+      "labels": {
+        "g0": "loose, let the stick rebound freely (= free)",
+        "g1": "light grip, back fingers just touching",
+        "g2": "firm grip, all fingers wrapped, small rebound",
+        "g3": "grip hard at contact, stick stays on the head (= dead)"
+      },
+      "cue": "Same as 05, soft."
+    }
+  ]
+}

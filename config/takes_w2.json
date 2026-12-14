@@ -1,0 +1,97 @@
+{
+  "_doc": "Week 2 take list for recorder v2 (built-in metronome, beat grid logged). One pad only. Count-in = 4 low clicks, then play from the HIGH click. Same start height and same swing for every level; only the grip at/after contact changes. Graded takes use a Williams-design bar order so each level follows every other level equally often.",
+  "bpm": 80,
+  "pad": "tom3 (note 43, same pad as Week 1) - same pad for every take",
+  "takes": [
+    {
+      "id": "01",
+      "name": "alt_medium",
+      "stroke": "alt",
+      "pattern": [
+        "free",
+        "dead"
+      ],
+      "block": 4,
+      "dynamic": "mf",
+      "n": 64,
+      "cue": "4 FREE, 4 DEAD, repeat (16 bars). Same height and swing for both."
+    },
+    {
+      "id": "02",
+      "name": "graded_medium",
+      "stroke": "graded",
+      "sequence": [
+        "g0",
+        "g1",
+        "g3",
+        "g2",
+        "g1",
+        "g2",
+        "g0",
+        "g3",
+        "g2",
+        "g3",
+        "g1",
+        "g0",
+        "g3",
+        "g0",
+        "g2",
+        "g1"
+      ],
+      "beats_per_bar": 4,
+      "dynamic": "mf",
+      "labels": {
+        "g0": "loose, let the stick rebound freely (= free)",
+        "g1": "light grip, rebound damped a little",
+        "g2": "firm grip, small rebound",
+        "g3": "grip hard at contact, stick stays on the head (= dead)"
+      },
+      "cue": "One grip level per bar, 4 hits each, 16 bars. Watch NOW / next bar on screen."
+    },
+    {
+      "id": "03",
+      "name": "graded_soft",
+      "stroke": "graded",
+      "sequence": [
+        "g0",
+        "g1",
+        "g3",
+        "g2",
+        "g1",
+        "g2",
+        "g0",
+        "g3",
+        "g2",
+        "g3",
+        "g1",
+        "g0",
+        "g3",
+        "g0",
+        "g2",
+        "g1"
+      ],
+      "beats_per_bar": 4,
+      "dynamic": "p",
+      "labels": {
+        "g0": "loose, let the stick rebound freely (= free)",
+        "g1": "light grip, rebound damped a little",
+        "g2": "firm grip, small rebound",
+        "g3": "grip hard at contact, stick stays on the head (= dead)"
+      },
+      "cue": "Same as 02, soft."
+    },
+    {
+      "id": "04",
+      "name": "alt_soft",
+      "stroke": "alt",
+      "pattern": [
+        "free",
+        "dead"
+      ],
+      "block": 4,
+      "dynamic": "p",
+      "n": 64,
+      "cue": "4 FREE, 4 DEAD, repeat (16 bars), soft."
+    }
+  ]
+}

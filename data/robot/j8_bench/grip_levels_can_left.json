@@ -1,0 +1,8 @@
+{
+ "t": "2026-12-12",
+ "how": "user turned the left J8 cam by hand (motor off) to each feel; angle read from the arm state (Arm(can_left, gripper=True), motors not enabled). j8_bench.py read showed 0 for the left arm.",
+ "loose_deg": -79.88,
+ "med_deg": -88.29,
+ "tight_deg": -194.82,
+ "notes": "Tighter = MORE NEGATIVE on the left (the right arm is the opposite: tighter = more positive). loose->med only 8.4 deg, med->tight 106.5 deg. The left arm ran at -74.9 deg (looser than loose) before this. Encoder absolute angles may shift after a power cycle: re-read before use."
+}

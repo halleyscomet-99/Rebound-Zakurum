@@ -1,0 +1,60 @@
+{
+  "session": "2026-10-16_S01",
+  "subject": "halley",
+  "arm": "right",
+  "created": "2026-10-16T00:20:14",
+  "myo": {
+    "placement": "upper forearm, logo on dorsal midline (extensor side)",
+    "landmark_cm_from_elbow_crease": null,
+    "photo": "photos/myo_position.jpg",
+    "flexor_channels": null,
+    "extensor_channels": null,
+    "mac": "F9:2E:A0:A5:2F:12",
+    "device_name": "RtLo"
+  },
+  "ded70": {
+    "note_map": {
+      "kick": 36,
+      "snare": 38,
+      "tom1": 48,
+      "tom2": 45,
+      "tom3": 43,
+      "hihat_open": 46,
+      "hihat_pedal": 44,
+      "crash": 49,
+      "ride": 51
+    },
+    "pad_settings": {
+      "S_sensitivity": null,
+      "T_threshold": null,
+      "U_curve": null
+    },
+    "double_stroke_retrigger_ok": null,
+    "study_note": 43
+  },
+  "stick": "",
+  "camera": {
+    "type": "RealSense (ghost_studio.py) + optional phone slow-mo",
+    "position": "right-front of the player, 30-45 deg off the side view",
+    "distance_m": null,
+    "height_m": null,
+    "tilt_deg": null,
+    "photo": "photos/camera_position.jpg"
+  },
+  "notes": "upper-arm Myo test: forearm F9:2E:A0:A5:2F:12 (RtLo), upper arm C6:8E:B5:0D:DE:BE (My Myo)",
+  "myo2": {
+    "placement": "upper arm, mid shoulder-elbow, logo pod on the triceps (back of arm)",
+    "landmark_cm_from_elbow_crease": null,
+    "mac": "C6:8E:B5:0D:DE:BE",
+    "tty": "/dev/ttyACM1",
+    "biceps_channels": [
+      1,
+      2
+    ],
+    "triceps_channels": [
+      5,
+      6
+    ],
+    "photo": "photos/myo2_position.jpg"
+  }
+}

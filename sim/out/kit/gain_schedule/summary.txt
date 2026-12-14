@@ -1,0 +1,83 @@
+Phase-dependent gain scheduling (mean over 3 segments); gains relative to the x1 robot defaults
+
+[none] constant gains (post = pre)
+mode  pre  post  win    beta  joints    F1  precision  recall  double_per_note  timing_abs_ms  vel_corr  vel_mae  rebound_mm  sat_frac  collisions
+none  1.0   1.0 0.05 matched 0123456 0.921      0.856   1.000            0.104          6.059     0.847   17.930      91.348       0.0         0.0
+none  1.5   1.5 0.05 matched 0123456 0.871      0.783   0.992            0.186          4.278     0.840   17.184      92.566       0.0         0.0
+none  2.0   2.0 0.05 matched 0123456 0.845      0.746   0.992            0.227          3.472     0.828   17.524      92.612       0.0         0.0
+[none] best 12 schedules by F1
+mode  pre  post   win    beta  joints    F1  precision  recall  double_per_note  timing_abs_ms  vel_corr  vel_mae  rebound_mm  sat_frac  collisions
+none  1.0  0.25 0.075 matched 0123456 0.957      0.923   0.994            0.060          7.259     0.847   20.075      94.665       0.0         0.0
+none  1.0  0.25 0.050 matched 0123456 0.946      0.904   0.994            0.068          6.852     0.844   18.641      92.753       0.0         0.0
+none  1.0  0.50 0.075 matched 0123456 0.940      0.893   0.994            0.082          6.691     0.847   18.955      93.073       0.0         0.0
+none  1.0  0.25 0.035 matched 0123456 0.938      0.890   0.994            0.082          6.545     0.846   18.340      91.891       0.0         0.0
+none  1.0  0.50 0.050 matched 0123456 0.935      0.885   0.994            0.086          6.465     0.845   18.228      92.032       0.0         0.0
+none  1.0  0.75 0.050 matched 0123456 0.922      0.861   0.997            0.101          6.241     0.846   18.044      91.584       0.0         0.0
+none  1.0  0.50 0.035 matched 0123456 0.921      0.861   0.994            0.097          6.293     0.845   18.095      91.623       0.0         0.0
+none  1.0  0.75 0.075 matched 0123456 0.921      0.861   0.994            0.101          6.280     0.846   18.297      92.003       0.0         0.0
+none  1.0  0.50 0.020 matched 0123456 0.921      0.858   0.997            0.104          6.187     0.845   18.089      91.392       0.0         0.0
+none  1.0  1.00 0.050 matched 0123456 0.921      0.856   1.000            0.104          6.059     0.847   17.930      91.348       0.0         0.0
+none  2.0  0.25 0.050 matched 0123456 0.920      0.856   0.996            0.121          4.032     0.834   15.932      93.805       0.0         0.0
+none  1.0  0.75 0.035 matched 0123456 0.919      0.856   0.997            0.104          6.172     0.845   18.075      91.470       0.0         0.0
+[none] effect of post-impact gain (pre 2, all joints, matched damping), mean over windows
+         F1  precision  recall  double_per_note  timing_abs_ms  vel_corr  vel_mae  rebound_mm  sat_frac  collisions
+post                                                                                                               
+0.25  0.892      0.815   0.994            0.150          3.926     0.835   16.314      93.742       0.0         0.0
+0.50  0.882      0.799   0.994            0.164          3.796     0.837   16.519      93.587       0.0         0.0
+0.75  0.876      0.790   0.994            0.178          3.698     0.836   16.711      93.378       0.0         0.0
+2.00  0.845      0.746   0.992            0.227          3.472     0.828   17.524      92.612       0.0         0.0
+[none] effect of the window (pre 2, post <= 0.5, all joints, matched)
+          F1  precision  recall  double_per_note  timing_abs_ms  vel_corr  vel_mae  rebound_mm  sat_frac  collisions
+win                                                                                                                 
+0.020  0.861      0.769   0.992            0.199          3.602     0.838   16.748      92.581       0.0         0.0
+0.035  0.872      0.785   0.992            0.177          3.754     0.836   16.412      92.728       0.0         0.0
+0.050  0.906      0.834   0.996            0.137          3.955     0.835   16.070      93.755       0.0         0.0
+0.075  0.910      0.842   0.996            0.116          4.131     0.835   16.437      95.594       0.0         0.0
+[none] which joints (pre 2, post <= 0.5)
+                    F1  precision  recall  double_per_note  timing_abs_ms  vel_corr  vel_mae  rebound_mm  sat_frac  collisions
+joints  beta                                                                                                                  
+0123    matched  0.857      0.764   0.992            0.213          3.558     0.834   17.173      92.411       0.0         0.0
+0123456 const    0.864      0.773   0.994            0.195          3.625     0.837   16.875      92.735       0.0         0.0
+        matched  0.887      0.807   0.994            0.157          3.861     0.836   16.417      93.665       0.0         0.0
+456     matched  0.875      0.790   0.993            0.172          3.757     0.836   16.389      93.693       0.0         0.0
+
+[pd] constant gains (post = pre)
+mode  pre  post  win    beta  joints    F1  precision  recall  double_per_note  timing_abs_ms  vel_corr  vel_mae  rebound_mm  sat_frac  collisions
+  pd  1.0   1.0 0.05 matched 0123456 0.827      0.766   0.915            0.166          6.047     0.619   25.771      92.523     0.001       0.000
+  pd  1.5   1.5 0.05 matched 0123456 0.820      0.773   0.897            0.177          4.794     0.585   22.503      92.023     0.001      30.333
+  pd  2.0   2.0 0.05 matched 0123456 0.817      0.753   0.908            0.189          4.269     0.598   22.380      88.423     0.002       0.000
+[pd] best 12 schedules by F1
+mode  pre  post   win    beta  joints    F1  precision  recall  double_per_note  timing_abs_ms  vel_corr  vel_mae  rebound_mm  sat_frac  collisions
+  pd  1.0  0.25 0.035 matched 0123456 0.843      0.775   0.936            0.148          6.456     0.594   27.922      93.661     0.001         0.0
+  pd  1.0  0.25 0.050 matched 0123456 0.841      0.779   0.928            0.145          6.297     0.581   27.603      93.856     0.001         0.0
+  pd  1.0  0.50 0.075 matched 0123456 0.838      0.773   0.928            0.148          6.367     0.595   27.332      94.311     0.001         0.0
+  pd  1.0  0.50 0.050 matched 0123456 0.836      0.774   0.925            0.151          6.253     0.609   27.193      93.647     0.001         0.0
+  pd  1.0  0.25 0.075 matched 0123456 0.835      0.776   0.920            0.140          6.500     0.593   27.198      93.914     0.001         0.0
+  pd  1.0  0.50 0.035 matched 0123456 0.835      0.774   0.924            0.159          6.199     0.614   26.678      93.559     0.001         0.0
+  pd  2.0  0.25 0.020 matched 0123456 0.833      0.765   0.929            0.179          4.473     0.596   22.895      89.672     0.002         0.0
+  pd  1.5  0.25 0.075 matched 0123456 0.832      0.764   0.927            0.147          5.212     0.621   24.720      94.835     0.003         0.0
+  pd  2.0  0.25 0.035 matched     456 0.831      0.758   0.932            0.178          4.422     0.594   23.201      89.736     0.005         0.0
+  pd  1.0  0.75 0.035 matched 0123456 0.831      0.769   0.921            0.169          6.081     0.627   25.835      92.860     0.001         0.0
+  pd  1.5  0.50 0.035 matched 0123456 0.831      0.768   0.921            0.168          4.922     0.608   23.393      92.446     0.001         0.0
+  pd  2.0  0.50 0.035 matched     456 0.831      0.766   0.922            0.172          4.391     0.609   22.572      89.436     0.005         0.0
+[pd] effect of post-impact gain (pre 2, all joints, matched damping), mean over windows
+         F1  precision  recall  double_per_note  timing_abs_ms  vel_corr  vel_mae  rebound_mm  sat_frac  collisions
+post                                                                                                               
+0.25  0.818      0.748   0.917            0.169          4.450     0.593   23.159      90.767     0.003         0.0
+0.50  0.816      0.746   0.915            0.178          4.405     0.603   22.651      90.691     0.004         0.0
+0.75  0.825      0.756   0.922            0.177          4.422     0.600   22.889      89.979     0.004         0.0
+2.00  0.817      0.753   0.908            0.189          4.269     0.598   22.380      88.423     0.002         0.0
+[pd] effect of the window (pre 2, post <= 0.5, all joints, matched)
+          F1  precision  recall  double_per_note  timing_abs_ms  vel_corr  vel_mae  rebound_mm  sat_frac  collisions
+win                                                                                                                 
+0.020  0.830      0.763   0.925            0.183          4.452     0.606   22.473      89.666     0.002         0.0
+0.035  0.819      0.746   0.919            0.177          4.334     0.601   23.065      89.676     0.003         0.0
+0.050  0.799      0.737   0.894            0.175          4.352     0.588   22.411      90.276     0.005         0.0
+0.075  0.819      0.742   0.926            0.159          4.572     0.598   23.671      93.300     0.005         0.0
+[pd] which joints (pre 2, post <= 0.5)
+                    F1  precision  recall  double_per_note  timing_abs_ms  vel_corr  vel_mae  rebound_mm  sat_frac  collisions
+joints  beta                                                                                                                  
+0123    matched  0.813      0.752   0.902            0.185          4.291     0.588   22.248      88.808     0.003         0.0
+0123456 const    0.824      0.754   0.927            0.188          4.432     0.609   22.526      90.012     0.003         0.0
+        matched  0.817      0.747   0.916            0.173          4.427     0.598   22.905      90.729     0.004         0.0
+456     matched  0.830      0.761   0.927            0.175          4.438     0.606   22.829      89.934     0.005         0.0

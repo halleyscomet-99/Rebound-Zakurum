@@ -1,0 +1,154 @@
+{
+ "ref_right_deg": [
+  22,
+  22,
+  -23,
+  35,
+  22,
+  5,
+  55
+ ],
+ "note": "12-10 tom2 double pose shape at the user-aligned tip points; twin only, UNVERIFIED on the real kit",
+ "poses": {
+  "right/snare": {
+   "q_deg": [
+    31.72,
+    24.32,
+    -88.27,
+    29.63,
+    64.72,
+    22.76,
+    37.16
+   ],
+   "tip_err_mm": 0.7,
+   "stick_dev_deg": 46.3,
+   "skirt_mm": 48,
+   "ok": true,
+   "u_ref": "right 12-10"
+  },
+  "right/tom2": {
+   "q_deg": [
+    29.41,
+    23.4,
+    -55.94,
+    32.66,
+    47.91,
+    14.74,
+    60.03
+   ],
+   "tip_err_mm": 0.1,
+   "stick_dev_deg": 4.7,
+   "skirt_mm": 50,
+   "ok": true
+  },
+  "right/tom3": {
+   "q_deg": [
+    25.68,
+    22.96,
+    -40.3,
+    9.97,
+    36.92,
+    -3.75,
+    50.31
+   ],
+   "tip_err_mm": 0.4,
+   "stick_dev_deg": 22.5,
+   "skirt_mm": 50,
+   "ok": true,
+   "u_ref": "right 12-10"
+  },
+  "right/ride": {
+   "q_deg": [
+    20.9,
+    57.22,
+    -7.4,
+    65.82,
+    48.38,
+    22.62,
+    21.47
+   ],
+   "tip_err_mm": 0.0,
+   "stick_dev_deg": 2.1,
+   "skirt_mm": 107,
+   "ok": true
+  },
+  "left/snare": {
+   "q_deg": [
+    -30.81,
+    -22.55,
+    88.28,
+    22.12,
+    -72.63,
+    -33.27,
+    22.27
+   ],
+   "tip_err_mm": 0.6,
+   "stick_dev_deg": 51.8,
+   "skirt_mm": 48,
+   "ok": true,
+   "u_ref": "mirrored stick direction"
+  },
+  "left/tom1": {
+   "q_deg": [
+    -34.19,
+    -16.13,
+    88.28,
+    22.86,
+    -86.91,
+    -22.43,
+    -6.07
+   ],
+   "tip_err_mm": 2.5,
+   "stick_dev_deg": 12.1,
+   "skirt_mm": 34,
+   "ok": true,
+   "u_ref": "mirrored stick direction"
+  },
+  "left/tom2": {
+   "q_deg": [
+    -55.18,
+    -12.28,
+    88.28,
+    57.01,
+    -88.28,
+    8.1,
+    38.38
+   ],
+   "tip_err_mm": 0.9,
+   "stick_dev_deg": 38.7,
+   "skirt_mm": 48,
+   "ok": true,
+   "u_ref": "mirrored stick direction"
+  },
+  "left/hihat": {
+   "q_deg": [
+    -29.86,
+    -21.33,
+    64.5,
+    8.11,
+    -75.26,
+    2.86,
+    15.52
+   ],
+   "tip_err_mm": 1.0,
+   "stick_dev_deg": 91.5,
+   "skirt_mm": 50,
+   "ok": true
+  },
+  "left/crash": {
+   "q_deg": [
+    -53.98,
+    -17.23,
+    25.56,
+    2.72,
+    -28.1,
+    -4.78,
+    -26.29
+   ],
+   "tip_err_mm": 0.3,
+   "stick_dev_deg": 27.0,
+   "skirt_mm": 50,
+   "ok": true
+  }
+ }
+}

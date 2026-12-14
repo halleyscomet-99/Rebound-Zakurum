@@ -1,0 +1,34 @@
+# Camera kit localisation config (robot/kitcam.py). Fill the TODOs after measuring.
+cameras:
+  head:                    # robot head Arducam IMX323 (/dev/video2): MJPG 1920x1080 ~30 fps (YUYV only 800x600);
+    type: uvc              # fixed focus, no zoom. Sees tom1 / tom2 only (2026-12-07): POV video + cross-check
+    device: /dev/v4l/by-id/usb-Arducam_Technology_Co.__Ltd._USB_2.0_Camera_SN0001-video-index0   # stable across replugs (index changes: was 2, now 8)
+    size: [1920, 1080]
+  rs:                      # RealSense D435i behind / above the robot: the whole kit (+ grippers); factory intrinsics
+    type: realsense
+    serial: null           # set if more than one RealSense is plugged in
+    size: [1920, 1080]     # colour 1920x1080 at 30 fps (1280x720: tags only ~35 px, 2026-12-08)
+    fps: 30
+
+tags:
+  family: DICT_APRILTAG_25h9
+  size_m: 0.0446           # black square edge of the 7 kit tags: printed 60 mm incl. white border (nominal
+                           # 46.7 mm), RealSense depth on tags 2/3 gave 44.4/44.8 mm (2026-12-08)
+  size_m_by_id: {}
+  gripper_size_m: 0.0223   # any tag not in `pieces` (gripper tags): printed 30 mm incl. border = 23.3 mm nominal,
+                           # x 0.955 like the kit tags (same printer, assumed; too small for a depth check)
+  # tag id -> piece. A tag lies flat on its piece's face; centre_offset_m is the face centre in the tag frame
+  # (tag x = to the right of the printed tag, y = up on the print), [0, 0] if the tag sits at the centre.
+  pieces:                  # confirmed by the user 2026-12-08 (RealSense frame rs_20261208_184823.png)
+    1: {piece: snare, centre_offset_m: [0, 0]}
+    2: {piece: tom1,  centre_offset_m: [0, 0]}
+    3: {piece: tom2,  centre_offset_m: [0, 0]}
+    4: {piece: tom3,  centre_offset_m: [0, 0]}
+    5: {piece: hihat, centre_offset_m: [0, 0], centre_shift_m: 0.05}   # cymbal tags: white border added 2026-12-08
+    6: {piece: crash, centre_offset_m: [0, 0], centre_shift_m: 0.05}
+    7: {piece: ride,  centre_offset_m: [0, 0], centre_shift_m: 0.05}
+  gripper: {right: 12, left: 11}   # V11.2 gripper tags (user, 2026-12-08)
+
+checkerboard:
+  inner_corners: [9, 6]    # TODO: inner corners (columns, rows) of the printed board
+  square_m: 0.025          # TODO: square edge in metres (measure the print)

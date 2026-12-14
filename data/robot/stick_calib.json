@@ -1,0 +1,45 @@
+{
+ "model": "rigid tip point in the twin's link7 frame (twin J7 offsets of model_calib.json applied), samples with spread <= 10 mm and < 12 cm from the twin tip; camera registration 2026-12-10 (front)",
+ "t": "2026-12-10 01:34:56",
+ "right": {
+  "tip_link7": [
+   0.31196417785329117,
+   0.036405073792050005,
+   0.1228342415206246
+  ],
+  "rms_mm": 27.92093997039348,
+  "n": 7,
+  "grip": "tight (J8 -48.9 deg, hand-set)",
+  "t": "2026-12-10 tight-grip run"
+ },
+ "left": {
+  "tip_link7": [
+   0.31936254293671595,
+   0.030453830544097078,
+   0.20570672535661455
+  ],
+  "twin_tip_link7": [
+   0.2958999999999999,
+   0.005999999999999992,
+   0.13759999999999997
+  ],
+  "rms_mm": 21.7,
+  "n_used": 7,
+  "n": 11
+ },
+ "right_loose_grip": {
+  "tip_link7": [
+   0.31507104201295594,
+   0.042917431902285405,
+   0.13612868648575532
+  ],
+  "twin_tip_link7": [
+   0.2960999999999999,
+   -0.0181,
+   0.14110000000000003
+  ],
+  "rms_mm": 20.8,
+  "n_used": 15,
+  "n": 15
+ }
+}

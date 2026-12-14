@@ -1,0 +1,16 @@
+{
+ "stick": "cad (sim/kit_bimanual.py KIT_STICK=cad, CAD_MOUNT)",
+ "source": "~/Downloads/Rebound_Current_MuJoCo/Rebound.xml",
+ "j7_model_minus_real_deg": {
+  "right": -63,
+  "left": -8
+ },
+ "kit_shift_m": [
+  -0.161,
+  -0.058,
+  0.008
+ ],
+ "fit": "8 taught contacts (right tom3, tom2, tom3_first_teach, tom3_loose; left snare, tom1, hihat, snare_first_teach); residual right 3-9 cm (loose 14), left 1-3 cm",
+ "status": "UNVERIFIED (2026-12-09)",
+ "kit_shift_note": "added to the camera-measured positions (camera hand-eye used the wrong v1 gripper geometry)"
+}
